@@ -5,18 +5,18 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (posting, bookings, renting)
 
-### 3. Spots (03/29/2019, 2 days)
-* Spots have locations
-* Spots have pictures 
+### 3. Homes (03/29/2019, 2 days)
+* Homes have locations
+* Homes have pictures 
 * Have available dates which they can be booked
 
 ### 4. Bookings (04/01/2019, 2 days)
-* Logged in users can book spots
-* Users can select the dates that they are booking a spot
+* Logged in users can book homes
+* Users can select the dates that they are booking a home
 
-### 5. Search Spots (04/02/2019, 1 day)
-* Users can search for spots by location
-* Users can search for spots by availability
+### 5. Search Homes (04/02/2019, 1 day)
+* Users can search for homes by location
+* Users can search for homes by availability
 
 ### 6. Reviews (04/03/2019, 1 day)
 * Users should be able to post reviews
