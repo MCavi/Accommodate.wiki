@@ -46,7 +46,7 @@
 * add index on `booker_id, presence: true`
 
 
-## `Comments`
+## `Reviews`
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`       |integer  |not null, primary key|
