@@ -6,8 +6,9 @@
 * Users can't use certain features without logging in (posting, bookings, renting)
 
 ### 3. Spots (03/29/2019, 2 days)
-* Logged in users can search spots
-* Logged in users can browse spots 
+* Spots have locations
+* Spots have pictures 
+* Have available dates which they can be booked
 
 ### 4. Bookings (04/01/2019, 2 days)
 * Logged in users can book spots
