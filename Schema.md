@@ -15,14 +15,13 @@
 * index on `session_token, unique: true`
 
 
-## `Homes`
+## `Listings`
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`       |integer  |not null, primary key|
 |`host_id` |integer |not null, foreign_key|
 |`location`|string |not null|
 |`rate`|integer|not null|
-|`availability`| ??? | not null |
 |`capacity`|integer|not null|
 |`num_bedroom`|integer||
 |`num_bed`|integer||
@@ -31,19 +30,21 @@
 |`description`|text||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-* index on `host_id, presence: true`
+
 
 
 ## `Bookings`
 |column name|data type|details|
 |-----------|---------|-------|
 | `id`       | integer  | not null, primary key |
-| `home_id` | integer | not null |
-| `booker_id` ? | integer | not null |
+| `listing_id` | integer | not null |
+| `renter_id` ? | integer | not null |
+| `start_date` | datetime | |
+| `end_date` | datetime | |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-* add index on `home_id, presence: true`
-* add index on `booker_id, presence: true`
+* `listing_id` references `id` in `Listings`
+* `renter_id` references `id` in `Users`
 
 
 ## `Reviews`
@@ -57,6 +58,6 @@
 |`rating` ? |integer ? | ??? |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-* index on `author_id, presence: true`
-* index on `home_id, presence: true`
+* `author_id` references `id` in `Users`
+
 
