@@ -3,7 +3,7 @@
 ### 2. New account creation, login, and guest/demo login (03/27/19, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (posting, bookings, renting)
+* Users can't use certain features without sign in or sign up
 
 ### 3. Homes (03/29/2019, 2 days)
 * Homes have locations
