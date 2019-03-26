@@ -7,7 +7,7 @@
 |`email`      |string   |not null, indexed, unique|
 |`first_name` |string   |not null|
 |`last_name`  |string   |not null|
-|`profile_thumb| string | not null |
+|`profile_thumb`| string | not null |
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
 |`created_at`|datetime|not null|
@@ -24,7 +24,7 @@
 |`address` | text | not null, indexed |
 | lat | float | not null, indexed |
 | long | float | not null, indexed |
-|`rate`|integer|not null|
+|`rate`|float|not null|
 |`capacity`|integer|not null|
 |`num_bedroom`|integer| not null|
 |`num_bed`|integer| not null |
