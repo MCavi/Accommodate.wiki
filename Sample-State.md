@@ -77,6 +77,7 @@
                 id: 2, 
                 listing_id: 36, 
                 renter_id: 13, 
+                status: approved,
                 start_date: "April 1, 2019",
                 end_date: "April 3, 2019"
             }
