@@ -35,7 +35,8 @@
                 capacity: 2,
                 num_bedroom: 1,
                 num_bathroom: 1,
-                description: "Just an amazing house"
+                description: "Just an amazing house",
+                rating: 4.2
             }
             28: {
                 id: 28,
@@ -49,7 +50,8 @@
                 capacity: 1,
                 num_bedroom: 1,
                 num_bathroom: 0,
-                description: "New house with beautiful views"
+                description: "New house with beautiful views",  
+                rating: 3.5
             }
 
         },
