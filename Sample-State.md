@@ -35,7 +35,6 @@
                 capacity: 2,
                 num_bedroom: 1,
                 num_bathroom: 1,
-                amenities: []
                 description: "Just an amazing house"
             }
             28: {
@@ -50,7 +49,6 @@
                 capacity: 1,
                 num_bedroom: 1,
                 num_bathroom: 0,
-                amenities: []
                 description: "New house with beautiful views"
             }
 
