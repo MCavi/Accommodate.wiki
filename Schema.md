@@ -39,6 +39,7 @@
 | `id`       | integer  | not null, primary key |
 | `listing_id` | integer | not null, indexed, foreign key |
 | `renter_id` | integer | not null, indexed, foreign key |
+| `status` | string | not null| 
 | `start_date` | datetime | not null |
 | `end_date` | datetime | not null |
 |`created_at`|datetime| not null |
