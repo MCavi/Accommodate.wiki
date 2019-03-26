@@ -29,7 +29,7 @@
 |`num_bedroom`|integer| not null|
 |`num_bed`|integer| not null |
 |`num_bathroom`|integer| not null|
-|`amenities `|text|not null|
+|`amenities `|text||
 |`description`|text|not null|
 |`created_at`| datetime |not null|
 |`updated_at`| datetime |not null|
