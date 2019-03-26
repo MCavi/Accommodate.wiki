@@ -25,6 +25,9 @@
 * `DELETE "api/bookings/:bookingId"` deletes a booking
 * `GET "api/users/:userId/bookings"` returns all bookings for a user 
 * `GET "api/listings/:listingId/bookings"` returns all bookings for a listing 
+* `PATCH /api/bookings/:bookingId/approved` updates to approved status for a booking
+* `PATCH /api/bookings/:bookingId/denied` updates to denied status for a booking
+* `PATCH /api/bookings/:bookingId/pending` updates to pending status for a booking
 
 
 ## `session`
