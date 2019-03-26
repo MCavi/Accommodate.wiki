@@ -27,7 +27,6 @@
 |`num_bedroom`|integer| not null|
 |`num_bed`|integer| not null |
 |`num_bathroom`|integer| not null|
-|`amenities `|text||
 |`description`|text|not null|
 |`created_at`| datetime |not null|
 |`updated_at`| datetime |not null|
@@ -39,7 +38,7 @@
 |-----------|---------|-------|
 | `id`       | integer  | not null, primary key |
 | `listing_id` | integer | not null, indexed, foreign key |
-| `renter_id` ? | integer | not null, indexed, foreign key |
+| `renter_id` | integer | not null, indexed, foreign key |
 | `start_date` | datetime | not null |
 | `end_date` | datetime | not null |
 |`created_at`|datetime| not null |
