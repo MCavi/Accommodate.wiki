@@ -7,7 +7,6 @@
 |`email`      |string   |not null, indexed, unique|
 |`first_name` |string   |not null|
 |`last_name`  |string   |not null|
-|`profile_thumb`| string | not null |
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
 |`created_at`|datetime|not null|
@@ -19,7 +18,6 @@
 |-----------|---------|-------|
 |`id`       |integer  |not null, primary key|
 |`host_id` |integer |not null, indexed, foreign_key|
-|`pictures`| ???? | |
 |`title` | string | not null |
 |`address` | text | not null, indexed |
 | lat | float | not null, indexed |
